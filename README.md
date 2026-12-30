@@ -1,4 +1,4 @@
-# Awesome Python Projects
+# Python Learning Projects
 
 A beginner-friendly command-line to-do list app built with Python.
 
